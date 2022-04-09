@@ -11,6 +11,19 @@ When thinking about data visualization, we use Run Charts and KPIs:
 
 * KPI are values calculated such that use a single number to give insight to the performance of a process (is it behaving expected range). This helps us to quickly and efficiently make decisions around what improvements we can make in our process.
 
+| Field          | Description                                                                           |
+|----------------|---------------------------------------------------------------------------------------|
+| sn|	Unique serial number for a given part|
+| pn|	part number |
+| op|	Manufacturing operation for the particular part|
+| part_desc|	description of the part type |
+| kc|	Key characteristic number|
+| msmts| measurement value for the key characteristic	|
+| max|	max value for a kc measurement|
+| min|	min value for a kc measurement|
+| esn|	Engine Serial Number|
+| vstream|	Supply chain value stream for the part |
+
 # Here is your task
 When our parts are manufactured, individual design attributes are machined into each part as it goes down the assembly line. This results in a finished part. This is called an operation. 
 
