@@ -9,6 +9,11 @@ When thinking about data visualization, we use Run Charts and KPIs:
 
 * A Run Chart is a line graph that is plotted over time. Run Charts are considered time series charts, they are used to plot data points (typically) over a given time frame. This helps us to track how our manufacturing process is performing over time as our machinery ages. 
 
+*An Example*
+
+![image](https://user-images.githubusercontent.com/72484101/162554134-a19e8006-d573-45b6-b1ad-0a1b81e06e75.png)
+
+
 * KPI are values calculated such that use a single number to give insight to the performance of a process (is it behaving expected range). This helps us to quickly and efficiently make decisions around what improvements we can make in our process.
 
 | Field          | Description                                                                           |
