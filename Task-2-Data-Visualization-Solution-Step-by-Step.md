@@ -23,11 +23,17 @@ Importing the data from the combined data set "manufacturing_combined.csv"
 
 ![image](https://user-images.githubusercontent.com/72484101/163048963-914201ce-077b-4114-8869-10f8bd48189a.png)
 
-**Explaining ** this figure is about the manufacturing specifications, we have a minimum measurement (min), maximum measurement (max), and the measurement value for the part to be accepted.
+**Explaining** this figure is about the manufacturing specifications, we have a minimum measurement (min), maximum measurement (max), and the measurement value for the part to be accepted.
 
-**msmts**:  measurement value for the key characteristic. Each kc must be within tolerances (min and max) for the part to be acceptable.
+**msmts** :  measurement value for the key characteristic. Each kc must be within tolerances (min and max) for the part to be acceptable.
 
-**max **: max value for a kc measurement. Each pn-op-kc combination should have a shared max value.
+**max**: max value for a kc measurement. Each pn-op-kc combination should have a shared max value.
 
 **min**: min value for a kc measurement. Each pn-op-kc combination should have a shared max value.
+
+* $Set$ the **X** Value of the graph: **SN (Serial Number)**
+     * (x value is the horizontal line from left to right)
+
+* $Set$ the **Y** Value: **MIN, MAX, MSMTS (Measurements)**
+    * (y value is the vertical line from the bottom to the top of the chart)
 
