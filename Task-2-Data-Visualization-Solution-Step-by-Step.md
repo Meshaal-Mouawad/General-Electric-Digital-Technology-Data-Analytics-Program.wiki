@@ -37,3 +37,10 @@ Importing the data from the combined data set "manufacturing_combined.csv"
 * $Set$ the **Y** Value: **MIN, MAX, MSMTS (Measurements)**
     * (y value is the vertical line from the bottom to the top of the chart)
 
+![image](https://user-images.githubusercontent.com/72484101/163064020-17ec7e42-2bc0-429a-81a4-838143efe20a.png)
+
+**Visualize of The Measurement of Each Operation**
+
+![image](https://user-images.githubusercontent.com/72484101/163064096-fcf58a73-792b-49b2-a050-b546e61cf2bb.png)
+
+
