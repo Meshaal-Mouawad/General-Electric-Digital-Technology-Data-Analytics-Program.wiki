@@ -5,9 +5,8 @@
 PyCharm allows you to create Markdown files and view it interactively. By default, PyCharm read any file with the `.md` or `.markdown` format files
 
 ## How To Set Up Frameworks Of Markdown in PyCharm
-<img src="https://user-images.githubusercontent.com/72484101/163272589-abd7a95c-08a5-46da-afa0-8bf319a90175.png" width="100" height="100" />
 
-![image](https://user-images.githubusercontent.com/72484101/163268375-a3183892-f789-4a62-af64-44ad2461eeaf.png)
+![image](https://user-images.githubusercontent.com/72484101/163276198-16bf9e7c-35ee-4943-ba8d-837b7cac2851.png)
 
 **Required plugin** Markdown (bundled)
 
@@ -92,12 +91,11 @@ To make Mermaid diagram in PyCharm with Markdown add `Mermaid `
 [Download it from here](https://enterprise.github.com/downloads/en/markdown-cheatsheet.pdf)
 
 ***
-# Download PyCharm
-https://www.jetbrains.com/pycharm/download/#section=windows
+# Download PyCharm for Community (free version)
 
-[<img alt="alt_text" width="40px" src="https://user-images.githubusercontent.com/72484101/163274605-3f6bfe90-3720-4f27-9b42-da5efdd86ed2.png" />](https://www.jetbrains.com/pycharm/download/#section=windows/)
-![image]()
+[<img alt="alt_text" width="auto" src="https://user-images.githubusercontent.com/72484101/163274605-3f6bfe90-3720-4f27-9b42-da5efdd86ed2.png" />](https://www.jetbrains.com/pycharm/download/#section=windows/)
 
+***
 
 # References 
 [1] This is how to create Markdown .md files in PyCharm by [clicking here]
