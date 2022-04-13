@@ -1,16 +1,21 @@
 
+<img src="https://user-images.githubusercontent.com/72484101/163253522-30f663d5-34b1-4bea-9914-aad7b09b4c74.png" width="900" height="400" />
+
 ![image](https://user-images.githubusercontent.com/72484101/163253522-30f663d5-34b1-4bea-9914-aad7b09b4c74.png)
 
 # Markdown with PyCharm 
 
 PyCharm allows you to create Markdown files and view it interactively. By default, PyCharm read any file with the path.md or .markdown format files
 
-## setup Markdown 
-**Required plugin:** Markdown (bundled)
+## How To Set Up Frameworks Of Markdown in PyCharm
+
+![image](https://user-images.githubusercontent.com/72484101/163268375-a3183892-f789-4a62-af64-44ad2461eeaf.png)
+
+**Required plugin** Markdown (bundled)
 
 To setup Markdown in your PyCharm Frameworks: Settings > Languages & Frameworks > Markdown.
 
-if you see Markdown already in the list then you should be OK, otherwise make sure to check the **Filename patterns: *.md and *.markdown**
+if you see Markdown already in the list then you should be OK, otherwise make sure to check the **Filename patterns:** .md and .markdown
 
 ![image](https://user-images.githubusercontent.com/72484101/163260016-cc5cf3c1-517c-4423-8392-5ceabad2ce1f.png)
 
@@ -51,7 +56,7 @@ The Markdown editor can create diagrams supported with Mermaid and PlantUML.
 ![image](https://user-images.githubusercontent.com/72484101/163267349-29e393f0-1fc9-4f07-b660-9b8823605c9a.png)
 
 ## Enable diagram support﻿
-1. Press Ctrl+Alt+S to open the IDE settings and select ** Languages & Frameworks | Markdown**.
+1. Press Ctrl+Alt+S to open the IDE settings and select **Languages & Frameworks | Markdown**.
 
 2. Enable either Mermaid or PlantUML under Markdown extensions.
 
@@ -68,6 +73,8 @@ To make Mermaid diagram in PyCharm with Markdown add `Mermaid `
 
 ![image](https://user-images.githubusercontent.com/72484101/163267119-c8af306c-dbba-4465-8f8c-c4ec057530d7.png)
 
+
+***
 
 
 # References 
