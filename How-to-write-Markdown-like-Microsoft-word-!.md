@@ -5,6 +5,7 @@
 PyCharm allows you to create Markdown files and view it interactively. By default, PyCharm read any file with the `.md` or `.markdown` format files
 
 ## How To Set Up Frameworks Of Markdown in PyCharm
+<img src="https://user-images.githubusercontent.com/72484101/163272589-abd7a95c-08a5-46da-afa0-8bf319a90175.png" width="100" height="100" />
 
 ![image](https://user-images.githubusercontent.com/72484101/163268375-a3183892-f789-4a62-af64-44ad2461eeaf.png)
 
@@ -74,11 +75,23 @@ To make Mermaid diagram in PyCharm with Markdown add `Mermaid `
 ***
 
 # Markdown Syntax
-Sheet Cheat for Markdown coding 
 
 ![image](https://user-images.githubusercontent.com/72484101/163270676-dfbfd50a-ee7c-42f1-8e3f-57bd642e42ba.png)
 
+> Markdown is a way to style text on 
+> the web. You control the display of 
+> the document; formaing words as 
+> bold or italic, adding images, and 
+> creating lists are just a few of the 
+> things we can do with Markdown. 
+> Mostly, Markdown is just regular text 
+> with a few non-alphabetic characters 
+> thrown in, like # or *.
+
+**Sheet Cheat for Markdown coding** 
 [Download it from here](https://enterprise.github.com/downloads/en/markdown-cheatsheet.pdf)
+
+***
 
 # References 
 [1] This is how to create Markdown .md files in PyCharm by [clicking here]
