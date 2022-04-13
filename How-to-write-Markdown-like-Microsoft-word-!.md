@@ -1,11 +1,8 @@
-
 <img src="https://user-images.githubusercontent.com/72484101/163253522-30f663d5-34b1-4bea-9914-aad7b09b4c74.png" width="auto" height="auto" />
 
-![image](https://user-images.githubusercontent.com/72484101/163253522-30f663d5-34b1-4bea-9914-aad7b09b4c74.png)
+# **Markdown with PyCharm** 
 
-# Markdown with PyCharm 
-
-PyCharm allows you to create Markdown files and view it interactively. By default, PyCharm read any file with the path.md or .markdown format files
+PyCharm allows you to create Markdown files and view it interactively. By default, PyCharm read any file with the `.md` or `.markdown` format files
 
 ## How To Set Up Frameworks Of Markdown in PyCharm
 
@@ -76,6 +73,12 @@ To make Mermaid diagram in PyCharm with Markdown add `Mermaid `
 
 ***
 
+# Markdown Syntax
+Sheet Cheat for Markdown coding 
+
+![image](https://user-images.githubusercontent.com/72484101/163270676-dfbfd50a-ee7c-42f1-8e3f-57bd642e42ba.png)
+
+[Download it from here](https://enterprise.github.com/downloads/en/markdown-cheatsheet.pdf)
 
 # References 
 [1] This is how to create Markdown .md files in PyCharm by [clicking here]
