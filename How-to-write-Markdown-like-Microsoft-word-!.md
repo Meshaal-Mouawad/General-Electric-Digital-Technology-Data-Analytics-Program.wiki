@@ -1,5 +1,5 @@
 
-<img src="https://user-images.githubusercontent.com/72484101/163253522-30f663d5-34b1-4bea-9914-aad7b09b4c74.png" width="900" height="400" />
+<img src="https://user-images.githubusercontent.com/72484101/163253522-30f663d5-34b1-4bea-9914-aad7b09b4c74.png" width="auto" height="auto" />
 
 ![image](https://user-images.githubusercontent.com/72484101/163253522-30f663d5-34b1-4bea-9914-aad7b09b4c74.png)
 
