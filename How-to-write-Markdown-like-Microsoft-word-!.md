@@ -95,7 +95,9 @@ To make Mermaid diagram in PyCharm with Markdown add `Mermaid `
 # Download PyCharm
 https://www.jetbrains.com/pycharm/download/#section=windows
 
-[https://www.jetbrains.com/pycharm/download/#section=windows](https://user-images.githubusercontent.com/72484101/163273476-a91431f0-0267-478e-8aee-25a6ee29c3e1.png)
+[<img alt="alt_text" width="40px" src="https://user-images.githubusercontent.com/72484101/163274605-3f6bfe90-3720-4f27-9b42-da5efdd86ed2.png" />](https://www.jetbrains.com/pycharm/download/#section=windows/)
+![image]()
+
 
 # References 
 [1] This is how to create Markdown .md files in PyCharm by [clicking here]
